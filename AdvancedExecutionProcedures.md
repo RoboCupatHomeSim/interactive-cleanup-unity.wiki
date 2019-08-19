@@ -7,13 +7,13 @@ In the mode for the competitive challenge, the existing EnvironmentInfoXX.json f
 In this case, an error is triggered during execution if these files are not found.  
 The competitive challenge can be performed by setting up the position and orientation of the relocatable objects and movements of the human avatar in the same state every time by generating these files in advance to load.
 
-In the data generation mode, need to prepare Oculus Rift + Oculus Touch. So have to enable [Virtual Reality Supported] in advance. ([Edit]-[Project Settings]-[Player]-[XR Settings] in Unity)  
+In the data generation mode, need to prepare Oculus Rift S. So have to enable [Virtual Reality Supported] in advance. ([Edit]-[Project Settings]-[Player]-[XR Settings] in Unity)  
 The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed to by the human avatar. In addition, EnvironmentInfoXX.json and AvatarMotionXX.dat also records and outputs the movement of the human avatar.
 
 
-# Generate the Competition Data Using Oculus Rift
+# Generate the Competition Data Using Oculus Rift S
 
-Generating competition data using Oculus Rift CV 1 + Oculus Touch is described below.  
+Generating competition data using Oculus Rift S is described below.  
 Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
 
 1. Enable "Virtual Reality Supported"
@@ -23,7 +23,7 @@ Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
 1. Start the ROS side program.
 1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the program.
 1. Proceed as usual until receiving "I_am_ready" message.
-1. Perform the pointing action using Oculus Touch as follows:  
+1. Perform the pointing action using Oculus Touch Controller as follows:  
     1. Press the A button or the X button. (Start recording the avatar motion)  
     1. Press the middle finger trigger to display a laser pointer.  
     1. Select the grasping target with the laser pointer and press the index finger trigger.  
