@@ -59,6 +59,13 @@ InteractiveCleanupConfig.json is a dedicated Interactive Cleanup settings file.
   <td> 8 </td><td> bgmVolume </td><td> float </td><td> 0.01 </td>
   <td> BGM Volume. (between 0 and 1)</td>
 </tr>
+<tr>
+  <td> 9 </td><td> reduceLoadInDataGen </td><td> bool </td><td> true </td>
+  <td> Reduce the load of the robot's sensor data when in data generation mode or not. <br>
+  This parameter is used to avoid a lot of robot sensor data flowing and slowing down the PC performance when using VR. <br>
+  <strong>true:</strong> Reduce the robot's sensor data in data generation mode. <br>
+  <strong>false:</strong> Same as always. </td>
+</tr>
 </table>
 
 
