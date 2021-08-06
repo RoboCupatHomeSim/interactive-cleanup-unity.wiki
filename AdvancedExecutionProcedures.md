@@ -32,18 +32,19 @@ Although the competition data is output in the above procedure, it is possible t
 In this way, it is possible to verify in real time how the robot moves according to the movement of the person who is pointing.
 
 
-# Resuming the Challenge from the Next Task After Ending a Task Before Completion
+# Resume the competition from the middle
 
-This section describes how to resume the challenge from the next task if the previous task is ended before completion for some reason.
+If a session is terminated before completion for any reason, have to restart the app and resume the competition from the next session.
 
-If isScoreFileUsed is true in InteractiveCleanupConfig.json, the file already including scores can be used to start the next task in the challenge.
+In that case, first add the score of the session that ended illegally to InteractiveCleanupScore.txt.
+Then set isScoreFileUsed to true in InteractiveCleanupConfig.json and run the application. The app will then read the scores from the InteractiveCleanupScore.txt and resume the competition from the next session that ended illegally.
 
 
-# Playback of Robot Movements During the Challenge
+# Playback of Robot Movements During the session
 
-This section describes how to playback the robot's movements during the challenge so that you can check them later. **Be aware this playback cannot fully reproduce collisions and changes to scores.**
+This section describes how to playback the robot's movements during the session so that you can check them later. **Be aware this playback cannot fully reproduce collisions and changes to scores.**
 
-If you run the app with playbackType set to **1** in InteractiveCleanupConfig.json, the robot's movements during the challenge will be exported to PlaybackXX.dat.
+If you run the app with playbackType set to **1** in InteractiveCleanupConfig.json, the robot's movements during the session will be exported to PlaybackXX.dat.
 After that, set the playbackType to **2** and then run the app to read and play the robot's movements from Playback00.dat.
 
 Note the number for the file to read is “00” for playback. You need to change the file name number to "00". Only one file can be used for playback each time.
