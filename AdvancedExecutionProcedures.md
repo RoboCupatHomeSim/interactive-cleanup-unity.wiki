@@ -44,9 +44,9 @@ If isScoreFileUsed is true in InteractiveCleanupConfig.json, the file already in
 
 # Playback of Robot Movements During the Challenge
 
-This section describes how to easily play back the movements of the robot for later review of the robot movements during the challenge. **Be aware this playback cannot fully reproduce collisions and changes to points during the challenge.**
+This section describes how to playback the robot's movements during the challenge so that you can check them later. **Be aware this playback cannot fully reproduce collisions and changes to scores.**
 
-If InteractiveCleanupConfig.json is executed with playbackType as **1**, the operational information during the challenge is exported to PlaybackXX.dat.
+If you run the app with playbackType set to **1** in InteractiveCleanupConfig.json, the robot's movements during the challenge will be exported to PlaybackXX.dat.
+After that, set the playbackType to **2** and then run the app to read and play the robot's movements from Playback00.dat.
 
-Thereafter, load the operational information from Playback00.dat and play back the movements by setting playbackType to **2** in InteractiveCleanupConfig.json and executing the program.  
-Make sure the number for the file to load is “00” for playback. The file name needs to be changed to “00” because the number of the attempt is used when recording the operation. Only one file can be used for playback each time the program starts.
+Note the number for the file to read is “00” for playback. You need to change the file name number to "00". Only one file can be used for playback each time.
