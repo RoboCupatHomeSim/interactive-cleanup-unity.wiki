@@ -8,43 +8,38 @@ In the data generation mode, need to prepare the VR headset(Oculus Quest 2).
 The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed by the human avatar. Then EnvironmentInfoXX.json and AvatarMotionXX.dat will be output.
 
 
-# Generate the Competition Data Using Oculus Quest 2
+# Generate the Competition data using Oculus Quest 2
 
 Generating competition data using Oculus Quest 2 is described below.  
 Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
 
-1. Enable "Virtual Reality Supported"
-    1. Click [Edit]-[Project Settings]-[Player] in Unity.
-    1. Click [XR Settings] of PlayerSettings on Inspector.
-    1. Check [Virtual Reality Supported] box.
-1. Start the ROS side program.
-1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the program.
+1. Start the ROS side application.
+1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the application.
 1. Proceed as usual until receiving "I_am_ready" message.
 1. Perform the pointing action using Oculus Touch Controller as follows:  
-    1. Press the A button or the X button. (Start recording the avatar motion)  
-    1. Press the middle finger trigger to display a laser pointer.  
-    1. Select the grasping target with the laser pointer and press the index finger trigger.  
+    1. Press the A button or the X button. (Start recording)  
+    1. Control the thumbstick to move the avatar as needed. And press the middle finger trigger to display a laser pointer.  
+    1. Select the grasping target with the laser pointer and press the index finger trigger.   
     1. Select the destination with the laser pointer and press the index finger trigger.
     1. Move back to initial position if you moved. (This is for re-pointing)  
-    1. Press the A button or X button. (recording end of avatar motion)  
+    1. Press the A button or X button. (End recording)  
 
-Although the competition data is output in the above procedure, it is possible to continue the ROS program to perform the cleanup task.  
-In this way, it is possible to verify in real time how the robot moves according to the movement of the person who is pointing.
-
-
-# Resume the competition from the middle
-
-If a session is terminated before completion for any reason, have to restart the app and resume the competition from the next session.
-
-In that case, first add the score of the session that ended illegally to InteractiveCleanupScore.txt.
-Then set isScoreFileUsed to true in InteractiveCleanupConfig.json and run the application. The app will then read the scores from the InteractiveCleanupScore.txt and resume the competition from the next session that ended illegally.
+The competition data is output in the above procedure, and it is also possible to verify in real time how the robot moves according to the movements of the human who is pointing.
 
 
-# Playback of Robot Movements During the session
+# Resume the Competition from the middle
+
+If a session is terminated before completion for any reason, have to restart the application and resume the competition from the next session.
+
+In that case, first add the score of the session that ended illegally to InteractiveCleanupScore.txt.  
+Then set isScoreFileUsed to true in InteractiveCleanupConfig.json and run the application. The application will then read the scores from the InteractiveCleanupScore.txt and resume the competition from the next session that ended illegally.
+
+
+# Playback of Robot Movements during the session
 
 This section describes how to playback the robot's movements during the session so that you can check them later. **Be aware this playback cannot fully reproduce collisions and changes to scores.**
 
-If you run the app with playbackType set to **1** in InteractiveCleanupConfig.json, the robot's movements during the session will be exported to PlaybackXX.dat.
-After that, set the playbackType to **2** and then run the app to read and play the robot's movements from Playback00.dat.
+If you run the application with playbackType set to **1** in InteractiveCleanupConfig.json, the robot's movements during the session will be exported to PlaybackXX.dat.  
+After that, set the playbackType to **2** and then run the application to read and play the robot's movements from Playback00.dat.
 
 Note the number for the file to read is “00” for playback. You need to change the file name number to "00". Only one file can be used for playback each time.
