@@ -1,19 +1,16 @@
-# Changes of Execution Mode (executionMode)
+# Execution Mode
 
-The program starts in the competition mode if the the executionMode of InteractiveCleanupConfig.json is **0**, it starts in the data generation mode if it is **1**.
+The application starts in the competition mode if the the executionMode of InteractiveCleanupConfig.json is **0**, it starts in the data generation mode if it is **1**.
 
+In the mode for the competition, the pre-generated EnvironmentInfoXX.json file is used to relocate objects and AvatarMotionXX.dat is used to reproduce the movements of the human avatar.  In this case, if these files are not found, an error will occur.
 
-In the mode for the competitive challenge, the existing EnvironmentInfoXX.json file is used to relocate objects and AvatarMotionXX.dat is used to reproduce the movements of the human avatar.  
-In this case, an error is triggered during execution if these files are not found.  
-The competitive challenge can be performed by setting up the position and orientation of the relocatable objects and movements of the human avatar in the same state every time by generating these files in advance to load.
-
-In the data generation mode, need to prepare Oculus Rift S. So have to enable [Virtual Reality Supported] in advance. ([Edit]-[Project Settings]-[Player]-[XR Settings] in Unity)  
-The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed to by the human avatar. In addition, EnvironmentInfoXX.json and AvatarMotionXX.dat also records and outputs the movement of the human avatar.
+In the data generation mode, need to prepare the VR headset(Oculus Quest 2).
+The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed by the human avatar. Then EnvironmentInfoXX.json and AvatarMotionXX.dat will be output.
 
 
-# Generate the Competition Data Using Oculus Rift S
+# Generate the Competition Data Using Oculus Quest 2
 
-Generating competition data using Oculus Rift S is described below.  
+Generating competition data using Oculus Quest 2 is described below.  
 Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
 
 1. Enable "Virtual Reality Supported"
