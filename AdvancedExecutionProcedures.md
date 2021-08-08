@@ -10,8 +10,9 @@ The position and orientation of relocatable objects is determined randomly upon 
 
 # Generate the Competition data using Oculus Quest 2
 
-Generating competition data using Oculus Quest 2 is described below.  
-Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.
+Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.  
+You can use Oculus Quest 2 to generate the competition data.  
+Please install [Steam](https://store.steampowered.com/about/), [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) and [Oculus Software](https://www.oculus.com/setup/) on your PC. [Oculus Link](https://support.oculus.com/articles/headsets-and-accessories/oculus-link/index-oculus-link) is also required.
 
 1. Start the ROS side application.
 1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the application.
