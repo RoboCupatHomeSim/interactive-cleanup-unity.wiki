@@ -26,7 +26,8 @@ Please install [Steam](https://store.steampowered.com/about/), [SteamVR](https:/
     1. Press the A button or X button. (End recording)  
 
 - The default number of the graspable objects is 13.
-- If you want to change the positions of the graspable objects, change the positions of Layout2019IC01/GraspingCandidatesPositions/GraspingCandidatesPositionXX.
+- If you want to change the positions of the graspable objects, change the positions of Layout2019IC01/GraspingCandidatesPositions/GraspingCandidatesPositionXX.  
+(The graspable objects will be placed randomly at the positions of GraspingCandidatesPositionXX.)
 
 The competition data is output in the above procedure, and it is also possible to verify in real time how the robot moves according to the movements of the human who is pointing.
 
