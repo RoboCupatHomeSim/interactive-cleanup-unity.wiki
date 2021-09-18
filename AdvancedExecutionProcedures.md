@@ -12,14 +12,15 @@ The position and orientation of relocatable objects is determined randomly upon 
 
 Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.  
 You can use Oculus Quest 2 to generate the competition data.  
-Please install [Steam](https://store.steampowered.com/about/), [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) and [Oculus Software](https://www.oculus.com/setup/) on your PC. [Oculus Link](https://support.oculus.com/articles/headsets-and-accessories/oculus-link/index-oculus-link) is also required.
+Please install [Steam](https://store.steampowered.com/about/), [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) and [Oculus Software](https://www.oculus.com/setup/) on your PC. [Oculus Link](https://support.oculus.com/articles/headsets-and-accessories/oculus-link/index-oculus-link) is also required.  
+Note that EnvironmentInfo**01**.json and AvatarMotion**01**.dat will be updated when you perform the following data generation procedure.
 
 1. Start the ROS side application.
 1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the application.
 1. Proceed as usual until receiving "I_am_ready" message.
 1. Perform the pointing action using Oculus Touch Controller as follows:  
     1. Press the A button or the X button. (Start recording)  
-    1. Control the thumbstick to move the avatar as needed. And press the middle finger trigger to display a laser pointer.  
+    1. Control the thumbstick to move the avatar as needed. And press the middle finger trigger to display a laser pointer. The laser is just a guide for pointing.  
     1. Select the grasping target with the laser pointer and press the index finger trigger.   
     1. Select the destination with the laser pointer and press the index finger trigger.
     1. Move back to initial position if you moved. (This is for re-pointing)  
