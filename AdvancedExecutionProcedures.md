@@ -20,7 +20,7 @@ Note that EnvironmentInfo**01**.json and AvatarMotion**01**.dat will be updated 
 1. Proceed as usual until receiving "I_am_ready" message.
 1. Perform the pointing action using Oculus Touch Controller as follows:  
     1. Press the A button or the X button. (Start recording)  
-    1. Control the thumbstick to move the avatar as needed. And press the middle finger trigger to display a laser pointer. The laser is just a guide for pointing.  
+    1. Control the thumbstick to move the avatar as needed. And press the middle finger trigger to display a laser pointer.  The laser is just a guide for pointing.  
     1. Select the grasping target with the laser pointer and press the index finger trigger.   
     1. Select the destination with the laser pointer and press the index finger trigger.
     1. Move back to initial position if you moved. (This is for re-pointing)  
