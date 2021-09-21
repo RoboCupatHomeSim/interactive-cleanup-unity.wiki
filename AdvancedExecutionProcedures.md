@@ -48,5 +48,5 @@ This section describes how to playback the robot's movements during the session 
 
 If you run the application with playbackType set to **1** in InteractiveCleanupConfig.json, the robot's movements during the session will be exported to PlaybackXX.dat.  
 After that, set the playbackType to **2** and then run the application to read and play the robot's movements from Playback00.dat.
-
+There is no need to launch the ROS application during playback.
 Enter the session number (e.g. 01) and click the [Read File] button.
